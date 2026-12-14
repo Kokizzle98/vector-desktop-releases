@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "app": {
-  "version": "2.33.0",
+  "version": "2.34.0",
   "date": "2026-12-14",
-  "notes": "Erste Version mit Auto-Update: Vector prüft beim Start auf neue Versionen und Inhalte (Umschalt+U zeigt den Stand).",
-  "page": "https://github.com/Kokizzle98/vector-desktop-releases/releases/tag/v2.33.0",
+  "notes": "Modelle fuer freigegebene Freunde: Anmeldung ueber die Vector-Web-Plattform (oben rechts: Anmelden (Modelle)), danach laedt Vector die 3D-Modelle im Hintergrund nach. Ohne Freigabe bleiben die Drahtgitter.",
+  "page": "https://github.com/Kokizzle98/vector-desktop-releases/releases/tag/v2.34.0",
   "msi": {
-   "name": "VectorDesktop_2.33.0_Test.msi",
-   "url": "https://github.com/Kokizzle98/vector-desktop-releases/releases/download/v2.33.0/VectorDesktop_2.33.0_Test.msi",
-   "sha256": "0c26db0fda676fad5a1e72eec8d6bfe462333fb38f45658a1b0de5f700637fa2",
-   "size": 43675648
+   "name": "VectorDesktop_2.34.0_Test.msi",
+   "url": "https://github.com/Kokizzle98/vector-desktop-releases/releases/download/v2.34.0/VectorDesktop_2.34.0_Test.msi",
+   "sha256": "a8eca0234879ed78cee5c4fc1b1dd775ec7dc0a2f8d6f2fe6eb86afe362e1318",
+   "size": 43720704
   }
  }
 }
