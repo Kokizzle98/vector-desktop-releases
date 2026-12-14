@@ -11,5 +11,11 @@
    "sha256": "a8eca0234879ed78cee5c4fc1b1dd775ec7dc0a2f8d6f2fe6eb86afe362e1318",
    "size": 43720704
   }
+ },
+ "modelle": {
+  "erlaubt": true,
+  "api": "https://qpbgtzjtwgkwlgpbataq.supabase.co/functions/v1/",
+  "anon_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFwYmd0emp0d2drd2xncGJhdGFxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTMwMTUzMzYsImV4cCI6MjEwODU5MTMzNn0.FBj2cKNMeGi59S_v9TvPJxTBH3w_6FV9Jl3EtPu7udQ",
+  "login": "https://sc-vector-terminal.vercel.app/desktop-login"
  }
 }
