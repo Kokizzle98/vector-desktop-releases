@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "app": {
-  "version": "2.35.0",
-  "date": "2026-12-14",
-  "notes": "Installer mit Assistent: Zielordner frei wählbar, Start über Vector.exe, saubere Ordner (app, runtime), Deinstallation mit Wahl Daten behalten/löschen, Anheften an Taskleiste/Start als Vector",
-  "page": "https://github.com/Kokizzle98/vector-desktop-releases/releases/tag/v2.35.0",
+  "version": "2.40.0",
+  "date": "2026-12-19",
+  "notes": "Star Citizen 5.0: Spieldaten (Schiffe mit Tempo-Werten, Baupläne, Ortsnamen inkl. Nyx), Quantum-Ziele und Standort für 5.0, Dashboard mit Tempo-Band, Sprungband und Herstellerlogo.",
+  "page": "https://github.com/Kokizzle98/vector-desktop-releases/releases/tag/v2.40.0",
   "msi": {
-   "name": "VectorDesktop_2.35.0.msi",
-   "url": "https://github.com/Kokizzle98/vector-desktop-releases/releases/download/v2.35.0/VectorDesktop_2.35.0.msi",
-   "sha256": "48ef6f3e7a39fef4376ebe858709a557da4004aa4e9b3744f80ebd87f840a68a",
-   "size": 43790336
+   "name": "VectorDesktop_2.40.0.msi",
+   "url": "https://github.com/Kokizzle98/vector-desktop-releases/releases/download/v2.40.0/VectorDesktop_2.40.0.msi",
+   "sha256": "a67ad2364eb44587af91c67a0a84e62b9f55db4bd4ccc238f82a5cdfb4df6d16",
+   "size": 44986368
   }
  },
  "modelle": {
